@@ -1,0 +1,12 @@
+# 자료: KRX·DART 원자료와 공시 본문은 다시 배포하지 않음
+data/
+# 비밀값
+.env
+config.json
+# 환경·임시 파일
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+~$*

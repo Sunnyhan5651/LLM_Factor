@@ -1,0 +1,40 @@
+{
+  "params": {
+    "train_start": "2019-01-01",
+    "train_end": "2021-04-30",
+    "val_end": "2022-12-31",
+    "oos_start": "2023-01-01",
+    "oos_end": "2026-10-31",
+    "universe_size": 500,
+    "min_price": 1000.0,
+    "min_history": 200,
+    "window": 5,
+    "min_posts": 20,
+    "shrink_k": 10.0,
+    "attn_base": 20,
+    "buy_pct": 0.8,
+    "keep_pct": 0.65,
+    "max_weight": 0.02,
+    "sector_band": 0.05,
+    "cost_bps": 30.0,
+    "nw_lags": 4,
+    "boot_n": 2000,
+    "boot_block": 8,
+    "seed": 42
+  },
+  "models": {
+    "M0": {
+      "hp": {
+        "alpha": 1.0
+      },
+      "val_ic": 0.06502318022130305
+    },
+    "M1": {
+      "hp": {
+        "alpha": 100.0
+      },
+      "val_ic": 0.0647754429040771
+    }
+  },
+  "note": "DART 공시 비교"
+}

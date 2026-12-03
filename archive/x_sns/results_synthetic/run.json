@@ -1,0 +1,54 @@
+{
+  "params": {
+    "train_start": "2019-01-01",
+    "train_end": "2021-04-30",
+    "val_end": "2022-12-31",
+    "oos_start": "2023-01-01",
+    "oos_end": "2026-10-31",
+    "universe_size": 500,
+    "min_price": 1000.0,
+    "min_history": 200,
+    "window": 5,
+    "min_posts": 20,
+    "shrink_k": 10.0,
+    "attn_base": 20,
+    "buy_pct": 0.8,
+    "keep_pct": 0.65,
+    "max_weight": 0.02,
+    "sector_band": 0.05,
+    "cost_bps": 30.0,
+    "nw_lags": 4,
+    "boot_n": 2000,
+    "boot_block": 8,
+    "seed": 42
+  },
+  "models": {
+    "M0_ridge": {
+      "hp": {
+        "alpha": 100000.0
+      },
+      "val_ic": 0.0021295046821573622
+    },
+    "M0_tree": {
+      "hp": {
+        "max_leaf_nodes": 4,
+        "max_iter": 50
+      },
+      "val_ic": 0.012376345398266262
+    },
+    "M1_ridge": {
+      "hp": {
+        "alpha": 1.0
+      },
+      "val_ic": 0.00026365332152164826
+    },
+    "M2_tree": {
+      "hp": {
+        "max_leaf_nodes": 4,
+        "max_iter": 150
+      },
+      "val_ic": 0.01704562158996894
+    }
+  },
+  "note": "가상 자료: 코드 점검용이며 성과 근거가 아님"
+}
